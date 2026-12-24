@@ -1,9 +1,1 @@
-[
-  {
-    "title": "مقدمة في البرمجة",
-    "author": "أحمد علي",
-    "category": "تقنية",
-    "cover": "https://example.com/cover1.jpg",
-    "pdf_url": "https://example.com/book1.pdf"
-  }
-]
+[{"title":"مقدمة في البرمجة","author":"أحمد علي","category":"تقنية","cover":"https://example.com/cover1.jpg","pdf_url":"https://example.com/book1.pdf"}]
